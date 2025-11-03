@@ -1,0 +1,15 @@
+{
+  "name": "Iris-Anomaly",
+  "base": "UCI Iris (ID 53)",
+  "rows": 164,
+  "features": 4,
+  "anomalies": 15,
+  "anomaly_ratio": 0.09146341463414634,
+  "seed": 48795291,
+  "construction": [
+    "feature_swapping",
+    "outlier_injection_\u00b15\u03c3",
+    "hybrid_concatenation"
+  ],
+  "preprocessing": "z-score on all four features (no dimensionality reduction)"
+}

@@ -1,0 +1,11 @@
+# Python cache and virtual environments
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Raw data and large files
+data/external/
+*.log
+data/processed/ccf_train.csv

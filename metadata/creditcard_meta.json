@@ -1,0 +1,12 @@
+{
+  "name": "Credit Card Fraud (processed)",
+  "source": "Kaggle (ULB ML Group)",
+  "rows_train": 227845,
+  "rows_test": 56962,
+  "features_out": 30,
+  "transformations": [
+    "Amount -> log1p + standardize",
+    "Time -> standardize"
+  ],
+  "note": "Raw creditcard.csv not included due to licensing; script-only reproduction."
+}
